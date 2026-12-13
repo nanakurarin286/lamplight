@@ -1,0 +1,23 @@
+/* LAMPLIGHT: the canvas is the whole page. The surround is the colour of the
+   backing board a printed sheet is pinned to. */
+html, body {
+  margin: 0;
+  height: 100%;
+  background: #cbbfa4;
+  overflow: hidden;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+canvas#stage {
+  background: #efe6d0;
+  max-width: 100vw;
+  max-height: 100vh;
+  aspect-ratio: 16 / 9;
+  box-shadow: 0 2px 0 #1d1913, 0 0 0 1px #1d1913;
+  cursor: default;
+}
